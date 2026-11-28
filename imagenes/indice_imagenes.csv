@@ -1,0 +1,34 @@
+﻿archivo,notebook,celda,seccion
+comun_01_modelo_datos_olist.png,Semana 2 (supervisado),15,"Construcción del modelo, creación de una sábana de datos c"
+comun_01_modelo_datos_olist.png,Semana 3 (no supervisado),15,"Construcción del modelo, creación de una sábana de datos c"
+comun_01_modelo_datos_olist.png,Semana 4 (PCA),15,"Construcción del modelo, creación de una sábana de datos c"
+nosup_01_esquemas_no_supervisado.png,Semana 3 (no supervisado),22,No supervisado (este módulo)
+nosup_01_esquemas_no_supervisado.png,Semana 4 (PCA),22,No supervisado (este módulo)
+nosup_02_aplicaciones_olist.png,Semana 3 (no supervisado),23,No supervisado (este módulo)
+nosup_02_aplicaciones_olist.png,Semana 4 (PCA),23,No supervisado (este módulo)
+nosup_03_kmeans_lloyd.png,Semana 3 (no supervisado),25,K-Means — objetivo matemático
+nosup_03_kmeans_lloyd.png,Semana 4 (PCA),25,K-Means — objetivo matemático
+nosup_04_kmeans_supuestos.png,Semana 3 (no supervisado),27,Coeficiente Silhouette
+nosup_04_kmeans_supuestos.png,Semana 4 (PCA),27,Coeficiente Silhouette
+s2_01_pipeline_metodologia_ml.png,Semana 2 (supervisado),31,Flujo para implementación de aprendizaje automático. 
+s2_02_arbol_anatomia.png,Semana 2 (supervisado),48,¿Qué es un árbol de decisión?
+s2_03_arbol_hiperparametros.png,Semana 2 (supervisado),51,
+s2_04_rf_hiperparametros.png,Semana 2 (supervisado),55,Hiperparámetros en Random Forest
+s2_05_rf_hiperparametros_adicionales.png,Semana 2 (supervisado),55,Hiperparámetros en Random Forest
+s2_06_rf_orden_tuning.png,Semana 2 (supervisado),58,Configuración recomendada — punto de partida
+s2_07_bias_variance.png,Semana 2 (supervisado),61,Feature importance — ¿cómo sabe RF qué variables importan
+s2_08_comparativa_lineal_arbol_rf.png,Semana 2 (supervisado),62,Feature importance — ¿cómo sabe RF qué variables importan
+s2_09_xgboost_intuicion_secuencial.png,Semana 2 (supervisado),74,XGBoost — Boosting
+s2_10_xgboost_hiperparametros.png,Semana 2 (supervisado),79,Subsampling
+s2_11_comparativa_rf_xgboost.png,Semana 2 (supervisado),80,Subsampling
+s2_12_metricas_clasificacion.png,Semana 2 (supervisado),103,Matemática — Random Forest y XGBoost para clasificación
+s2_13_modelos_clasificacion.png,Semana 2 (supervisado),105,¿Qué métrica priorizar en nuestros targets?
+s2_14_metricas_multiclase.png,Semana 2 (supervisado),124,XGBoost multiclase
+s4_01_pca_intuicion_geometrica.png,Semana 4 (PCA),44,Combinaciones lineales
+s4_02_pca_preprocesado_pros_contras.png,Semana 4 (PCA),48,Scores (coordenadas proyectadas)
+s4_03_cluster0_vip.png,Semana 4 (PCA),76,Interpretación de clusters en modelo de negocio
+s4_04_cluster1_estandar.png,Semana 4 (PCA),76,Interpretación de clusters en modelo de negocio
+s4_05_cluster2_recurrente.png,Semana 4 (PCA),76,Interpretación de clusters en modelo de negocio
+s4_06_cluster3_insatisfecho_producto.png,Semana 4 (PCA),76,Interpretación de clusters en modelo de negocio
+s4_07_cluster4_insatisfecho_logistica.png,Semana 4 (PCA),76,Interpretación de clusters en modelo de negocio
+s4_08_mapa_clusters_pca.png,Semana 4 (PCA),77,Combinación en mapa con PCA. 
